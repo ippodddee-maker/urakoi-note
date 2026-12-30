@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://urakoi-note.com/sitemap.xml
